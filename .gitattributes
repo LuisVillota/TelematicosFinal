@@ -1,0 +1,2 @@
+etc/nginx/certs/server.crt -text
+etc/nginx/certs/server.key -text

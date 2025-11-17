@@ -12,4 +12,3 @@ class Users(db.Model):
         self.email = email
         self.username = username
         self.password = password
-
